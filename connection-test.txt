@@ -1,0 +1,1 @@
+GitHub connection diagnostic: harmless text file used to verify repository write access.
